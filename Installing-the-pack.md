@@ -1,4 +1,4 @@
-Currently, the easiest ways to install the are via [MultiMC](https://multimc.org/), or [Prism Launcher](https://prismlauncher.org/).
+Currently, the easiest ways to install the modpack are via [MultiMC](https://multimc.org/), or [Prism Launcher](https://prismlauncher.org/).
 
 | Feature/Edition                | Prism Launcher | MultiMC | MultiMC (auto-update) | Vanilla launcher (manual install) |
 |--------------------------------|----------------|---------|-----------------------|-----------------------------------|
@@ -49,3 +49,6 @@ To enable the optional mods click on the Instance and press edit -> mods -> enab
 Depending on how well [Fabulously-Optimized's](https://modrinth.com/modpack/fabulously-optimized) installer goes, an installer will be created based on it.
 
 https://github.com/Fabulously-Optimized/vanilla-installer
+
+### theseus (Waiting on release)
+https://github.com/modrinth/theseus
