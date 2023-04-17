@@ -9,6 +9,8 @@ Currently, the easiest ways to install the modpack are via [MultiMC](https://mul
 
 ### Prism Launcher (recommended) & MultiMC
 
+Video on how to install Prism: https://www.youtube.com/watch?v=jMi3UA62KPw
+
 1. Click "Add Instance" then modrinth
 2. Search "Unofficial 8BC Client"
 3. Then click "Ok" and wait for mods to install
