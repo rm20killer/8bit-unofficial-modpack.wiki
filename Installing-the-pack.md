@@ -7,7 +7,7 @@ Currently, the easiest ways to install the modpack are via [MultiMC](https://mul
 | Easy pack upgrade for newer MC | ✅              | ❌       | ❌                     | ❌                                 |
 | Add mods with few clicks       | ✅              | ❌       | ❌                     | ❌                                 |
 
-### Prism Launcher & MultiMC (recommended)
+### Prism Launcher (recommended) & MultiMC
 
 1. Click "Add Instance" then modrinth
 2. Search "Unofficial 8BC Client"
@@ -43,6 +43,9 @@ To enable the optional mods click on the Instance and press edit -> mods -> enab
 3. Go to your ./minecraft folder and create a folder called `mods` if not there
 4. Drag all fies in the zip from the folder called "Minecraft" into your Minecraft folder
 5. To install optional mods, find the "optional" folder and drag what ever mods you want
+
+### Curseforge (Not supported)
+Curseforge is not supported as it does not support quilt and some core mods are ending support for curseforge
 
 ### Vanilla launcher (Installer)
 
