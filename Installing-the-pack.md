@@ -1,4 +1,4 @@
-Currently, the easiest ways to install the modpack are via [MultiMC](https://multimc.org/), or [Prism Launcher](https://prismlauncher.org/).
+Currently, the easiest ways to install the modpack are via [Modrinth App](https://modrinth.com/app), or [Prism Launcher](https://prismlauncher.org/).
 
 | Feature/Edition                | Prism Launcher | Modrinth | MultiMC  | Vanilla launcher (manual install) |
 |--------------------------------|----------------|---------|-----------------------|-----------------------------------|
