@@ -44,22 +44,8 @@ To enable the optional mods click on the Instance and press edit -> mods -> enab
 2. Search "Unofficial 8BC Client"
 3. Click play
 
-### Vanilla launcher (manual install) - NOT READY
-
-1. Go to [QuiltMC](https://quiltmc.org/en/install/client/) and follow instructions to install quilt
-2. Download the Zip file containing all the files at
-3. Go to your ./minecraft folder and create a folder called `mods` if not there
-4. Drag all fies in the zip from the folder called "Minecraft" into your Minecraft folder
-5. To install optional mods, find the "optional" folder and drag what ever mods you want
+### Vanilla launcher (Not supported)
+Please use Modrinth or Prism
 
 ### Curseforge (Not supported)
 Curseforge is not supported as it does not support quilt and some core mods are ending support for curseforge
-
-### Vanilla launcher (Installer)
-
-Depending on how well [Fabulously-Optimized's](https://modrinth.com/modpack/fabulously-optimized) installer goes, an installer will be created based on it.
-
-https://github.com/Fabulously-Optimized/vanilla-installer
-
-### theseus (Waiting on release)
-https://github.com/modrinth/theseus
